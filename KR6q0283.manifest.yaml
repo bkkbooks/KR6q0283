@@ -1,0 +1,412 @@
+canonical_identifier: bkk:krp/KR6q0283/v1
+canonical_location: https://kanripo.org/bkk/KR6q0283/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 雪菴從瑾禪師頌古
+  identifiers:
+    alt_id:
+    - X69n1348
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X69/X69n1348.xml
+    old_id: X69n1348
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6q0283_000.yaml, hash: 'sha256:c5bd760ac22932091b01f3de997641aaf0e88ada05c99c829217404744fe6372'}
+  - {seq: 1, filename: KR6q0283_001.yaml, hash: 'sha256:ce2c2336e5f92000caacd0d0dfae2bb345fa47e628c7a46783917d723550d255'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6q0283_001.markers.yaml, hash: 'sha256:b8c52470320558735d52772f31acacab91e004a72b0497d00e442211a58a6d0f'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6q0283_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 1502
+  label: 雪庵從瑾禪師頌古集
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0283_X_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 女子出定
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0283_X_001-mulu-2
+    span:
+    - body
+    - 24
+    - 24
+  label: 舍利弗入城遙見月上女出城
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0283_X_001-mulu-3
+    span:
+    - body
+    - 56
+    - 56
+  label: 楞嚴經佛謂阿難見見之時見非是見見猶離見見不能及
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0283_X_001-mulu-4
+    span:
+    - body
+    - 107
+    - 107
+  label: 迦葉門前剎竿
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0283_X_001-mulu-5
+    span:
+    - body
+    - 141
+    - 141
+  label: 師子尊者赴罽賓
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0283_X_001-mulu-6
+    span:
+    - body
+    - 175
+    - 175
+  label: 達磨見梁武帝
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0283_X_001-mulu-7
+    span:
+    - body
+    - 209
+    - 209
+  label: 達磨隻履西歸
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0283_X_001-mulu-8
+    span:
+    - body
+    - 243
+    - 243
+  label: 二祖安心
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0283_X_001-mulu-9
+    span:
+    - body
+    - 267
+    - 267
+  label: 六祖因僧問黃梅衣鉢是何人得祖云會佛法者得僧曰和尚還得不祖曰不得僧曰因甚不得祖曰我不會佛法
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0283_X_001-mulu-10
+    span:
+    - body
+    - 335
+    - 335
+  label: 忠國師三喚侍者
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0283_X_001-mulu-11
+    span:
+    - body
+    - 362
+    - 362
+  label: 馬祖云自從胡亂後三十年不曾缺鹽醬喫
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0283_X_001-mulu-12
+    span:
+    - body
+    - 407
+    - 407
+  label: 百丈曰老僧昔日被馬大師一喝直得三日
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0283_X_001-mulu-13
+    span:
+    - body
+    - 424
+    - 424
+  label: 耳聾眼黑
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0283_X_001-mulu-14
+    span:
+    - body
+    - 456
+    - 456
+  label: 南泉曰馬祖說即心即佛王老師不恁麼道不是心不是佛不是物恁麼道還有過麼
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0283_X_001-mulu-15
+    span:
+    - body
+    - 509
+    - 509
+  label: 夾山曰我當初在大梅失却一隻眼
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0283_X_001-mulu-16
+    span:
+    - body
+    - 551
+    - 551
+  label: 槃山將順世告眾曰有人邈得我真否將所寫真呈皆不契師意普化出曰某甲邈得師曰何不呈似老僧化乃打筋斗而出師曰這漢向後掣風狂去在
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0283_X_001-mulu-17
+    span:
+    - body
+    - 638
+    - 638
+  label: 魯祖面壁
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0283_X_001-mulu-18
+    span:
+    - body
+    - 670
+    - 670
+  label: 藥山造石頭之室
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0283_X_001-mulu-19
+    span:
+    - body
+    - 705
+    - 705
+  label: 時人見此一株花如夢相似
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0283_X_001-mulu-20
+    span:
+    - body
+    - 744
+    - 744
+  label: 甘贄設粥
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0283_X_001-mulu-21
+    span:
+    - body
+    - 776
+    - 776
+  label: 南泉平常心是道
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0283_X_001-mulu-22
+    span:
+    - body
+    - 811
+    - 811
+  label: 趙州曰老僧使得十二時
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0283_X_001-mulu-23
+    span:
+    - body
+    - 849
+    - 849
+  label: 趙州行脚到臨濟
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0283_X_001-mulu-24
+    span:
+    - body
+    - 886
+    - 886
+  label: 秘魔木杈
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0283_X_001-mulu-25
+    span:
+    - body
+    - 918
+    - 918
+  label: 祇林降魔
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0283_X_001-mulu-26
+    span:
+    - body
+    - 950
+    - 950
+  label: 臨濟陞堂有僧出師便喝僧亦喝便禮拜師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0283_X_001-mulu-27
+    span:
+    - body
+    - 967
+    - 967
+  label: 便打
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0283_X_001-mulu-28
+    span:
+    - body
+    - 999
+    - 999
+  label: 趙州問大同禪師大死底人却活時如何師曰不許夜行投明須到
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0283_X_001-mulu-29
+    span:
+    - body
+    - 1053
+    - 1053
+  label: 興化與旻德問答
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0283_X_001-mulu-30
+    span:
+    - body
+    - 1086
+    - 1086
+  label: 興化見同參來纔上法堂便喝僧亦喝
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0283_X_001-mulu-31
+    span:
+    - body
+    - 1126
+    - 1126
+  label: 巖頭因僧問古帆不掛時如何師曰後園驢喫草
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0283_X_001-mulu-32
+    span:
+    - body
+    - 1165
+    - 1165
+  label: 乾峯一路涅槃門
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0283_X_001-mulu-33
+    span:
+    - body
+    - 1202
+    - 1202
+  label: 雲門上堂聞聲悟道見色明心遂舉起手曰觀世音菩薩將錢買餬餅放下手曰元來祇是饅頭
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0283_X_001-mulu-34
+    span:
+    - body
+    - 1266
+    - 1266
+  label: 禾山解打鼓
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0283_X_001-mulu-35
+    span:
+    - body
+    - 1299
+    - 1299
+  label: 法華因僧問生死事大請師相救師曰洞庭湖裏失却船
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0283_X_001-mulu-36
+    span:
+    - body
+    - 1349
+    - 1349
+  label: 黃龍三關
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0283_X_001-mulu-37
+    span:
+    - body
+    - 1461
+    - 1461
+  label: 五祖演曰倩女離魂那个是真底
+  type: mulu
+  level: 1
+hash: sha256:3f4ae45d69be75ccc40e8f9757608bd9dcb35bacf31360ab530babb46d7b4e64
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

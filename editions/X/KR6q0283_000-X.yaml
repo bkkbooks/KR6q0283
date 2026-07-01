@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6q0283/x/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 雪菴從瑾禪師頌古
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X69/X69n1348.xml
+    old_id: X69n1348
+hash: sha256:c5bd760ac22932091b01f3de997641aaf0e88ada05c99c829217404744fe6372
