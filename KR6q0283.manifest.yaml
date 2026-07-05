@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6q0283_000.yaml, hash: 'sha256:c5bd760ac22932091b01f3de997641aaf0e88ada05c99c829217404744fe6372'}
-  - {seq: 1, filename: KR6q0283_001.yaml, hash: 'sha256:ce2c2336e5f92000caacd0d0dfae2bb345fa47e628c7a46783917d723550d255'}
+  - {seq: 1, filename: KR6q0283_001.yaml, hash: 'sha256:7255bb43a7bc2926fffa720b9aeac8782f9a36851ab9b7d1060f8b60839775a7'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6q0283_001.markers.yaml, hash: 'sha256:b8c52470320558735d52772f31acacab91e004a72b0497d00e442211a58a6d0f'}
+  - {seq: 0, role: markers, filename: assets/KR6q0283_000.markers.yaml, hash: 'sha256:f9b519d68ac0820ae4df461b1f8c4639a7f0432a76f1fe3add09b2aa842fd406'}
+  - {seq: 1, role: markers, filename: assets/KR6q0283_001.markers.yaml, hash: 'sha256:15b6aad70dad4bcf97e33f5c3c3272a1031c9759b6e5690beb8ec96501c67111'}
 table_of_contents:
 - ref:
     seq: 1
@@ -406,7 +407,4 @@ table_of_contents:
   label: 五祖演曰倩女離魂那个是真底
   type: mulu
   level: 1
-hash: sha256:3f4ae45d69be75ccc40e8f9757608bd9dcb35bacf31360ab530babb46d7b4e64
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:e0cc2e1d15b98204c18f9ac8a82b81f77db8a4cadc5f549e0e15b01a3f80f9c2
