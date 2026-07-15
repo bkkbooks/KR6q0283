@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6q0283/v1
 canonical_location: https://kanripo.org/bkk/KR6q0283/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 雪菴從瑾禪師頌古
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6q0283_000.yaml, hash: 'sha256:c5bd760ac22932091b01f3de997641aaf0e88ada05c99c829217404744fe6372'}
-  - {seq: 1, filename: KR6q0283_001.yaml, hash: 'sha256:7255bb43a7bc2926fffa720b9aeac8782f9a36851ab9b7d1060f8b60839775a7'}
+  - {seq: 1, filename: KR6q0283_001.yaml, hash: 'sha256:15200b7382d19a2dc468f05d6b2d2edd420db2c9ba7bfc6e6faf1840ec7dcfec'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6q0283_000.markers.yaml, hash: 'sha256:f9b519d68ac0820ae4df461b1f8c4639a7f0432a76f1fe3add09b2aa842fd406'}
-  - {seq: 1, role: markers, filename: assets/KR6q0283_001.markers.yaml, hash: 'sha256:15b6aad70dad4bcf97e33f5c3c3272a1031c9759b6e5690beb8ec96501c67111'}
+  - {seq: 1, role: markers, filename: assets/KR6q0283_001.markers.yaml, hash: 'sha256:985c9fab99af9749c53e04c6385b88de41f0298c6766e6c421102fd79c8740ee'}
 table_of_contents:
 - ref:
     seq: 1
@@ -407,4 +407,7 @@ table_of_contents:
   label: 五祖演曰倩女離魂那个是真底
   type: mulu
   level: 1
-hash: sha256:e0cc2e1d15b98204c18f9ac8a82b81f77db8a4cadc5f549e0e15b01a3f80f9c2
+hash: sha256:e303aeb922320cf9c6a267cdab639876289cfe753fc4233048d3947849a439a9
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
